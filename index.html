@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mind Master - Cakkhupala Thera</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --accent-color: #bb86fc;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        .container { max-width: 800px; width: 100%; }
+        .lang-toggle {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .lang-btn {
+            background: none;
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            padding: 5px 15px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        h1 { color: var(--accent-color); border-bottom: 1px solid #333; padding-bottom: 10px; }
+        .content-en { display: none; }
+        footer { margin-top: 50px; font-size: 0.8em; color: #666; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="lang-toggle">
+        <button class="lang-btn" onclick="toggleLang()">TH | EN</button>
+    </div>
+
+    <div id="content-th" class="content-th">
+        <h1>ใจเป็นประธาน : บทเรียนจากพระจักขุปาล</h1>
+        <p><i>"ธรรมทั้งหลายมีใจเป็นหัวหน้า มีใจเป็นใหญ่ สำเร็จได้ด้วยใจ"</i></p>
+        <hr>
+        <h3>ปรัชญาการใช้ชีวิต</h3>
+        <p>ในโลกที่วุ่นวาย การฝึกใจให้หยุดนิ่งคือพลังที่ยิ่งใหญ่ที่สุด พระจักขุปาลเถระแสดงให้เราเห็นว่า แม้ดวงตาจะมืดบอด แต่หากใจสว่างไสว ชีวิตก็ย่อมพบกับความสุขที่แท้จริง</p>
+        <ul>
+            <li><b>สติในยุคดิจิทัล:</b> คิดก่อนคลิก รู้ตัวก่อนตอบโต้</li>
+            <li><b>ชีวิตที่เรียบง่าย:</b> ลดสิ่งรบกวน เพื่อเพิ่มคุณภาพของจิตใจ</li>
+        </ul>
+    </div>
+
+    <div id="content-en" class="content-en">
+        <h1>Mind is Preeminent : Lessons from Ven. Cakkhupala</h1>
+        <p><i>"Mind precedes all mental states. Mind is their chief; they are all mind-wrought."</i></p>
+        <hr>
+        <h3>Living Philosophy</h3>
+        <p>In a chaotic world, a still mind is the ultimate power. Ven. Cakkhupala showed us that even when the eyes are blind, a bright mind leads to true happiness.</p>
+        <ul>
+            <li><b>Digital Mindfulness:</b> Think before clicking, be aware before reacting.</li>
+            <li><b>Artisan Minimalism:</b> Reduce distractions to enhance mental quality.</li>
+        </ul>
+    </div>
+
+    <footer>
+        © 2026 Creative Dharma Project | Built with Slow Life & Minimalist Heart
+    </footer>
+</div>
+
+<script>
+    function toggleLang() {
+        const th = document.getElementById('content-th');
+        const en = document.getElementById('content-en');
+        if (th.style.display === "none") {
+            th.style.display = "block";
+            en.style.display = "none";
+        } else {
+            th.style.display = "none";
+            en.style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>
