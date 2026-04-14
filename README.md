@@ -30,5 +30,5 @@ Responsive Experience: แสดงผลได้ดีบน Desktop และ
 🧘 Reflection (ข้อคิด)
 "ในวันที่โลกพยายามอ่านใจเราผ่านข้อมูล... เราได้กลับมาอ่านใจตัวเองบ้างแล้วหรือยัง?"
 
-Crafted with heart by Jarukitti
+Crafted with heart by J.E.Sapparojpattana
 Former University Assistant Lecturer | Artisan Minimalist | Digital Dharma Creator
